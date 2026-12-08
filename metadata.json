@@ -1,0 +1,6 @@
+{
+  "name": "J.A.R.V.I.S. — Futuristic AI Command HUD",
+  "description": "Stateless Jarvis-style AI assistant with multi-persona switching, dynamic Gemini model selection, voice I/O, and bring-your-own-key support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
